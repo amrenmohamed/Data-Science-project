@@ -1,1 +1,1 @@
-# Data-Science-project
+# data-science-projects
